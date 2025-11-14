@@ -21,3 +21,13 @@ console.log(signup("teja"));  // Already registered
 console.log(signup("newUser")); // Signup successful
 
 module.exports = signup;
+function login(userName, password) {
+  // Predefined list of users (inside function as required)
+  let registeredUsers = ["kiran", "teja", "ram", "sita"];
+
+  // Check if username exists
+  if (!registeredUsers.includes(userName)) {
+    return "User Not Found, Please Signup";
+  }
+}
+console.log(login("kiran","emp@123"))
